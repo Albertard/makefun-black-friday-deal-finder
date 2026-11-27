@@ -1,0 +1,295 @@
+// Deal data for FridayFinds — Black Friday 2026.
+// Every price below was read on 27 Nov 2026 (Asia/Jakarta) from the store's
+// own product page, or from a deals publication that names the store and the
+// price it read there. "usual" is the store's own list / comparable value at
+// the time of checking; where a store quotes a comparable value instead of a
+// past selling price, the evidence line says so in plain language.
+// All prices are USD. Links go straight to the store product page.
+
+const CHECKED_LABEL = "27 Nov 2026";
+
+const DEALS = [
+  {
+    id: "sony-xm5",
+    name: "Sony WH-1000XM5 Wireless Noise-Cancelling Headphones — Black",
+    category: "audio",
+    store: "Best Buy",
+    sale: 169.99,
+    usual: 398.00,
+    link: "https://www.bestbuy.com/product/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-black/J7XSRH5CXG",
+    verdict: "new-low",
+    evidence:
+      "Lowest price DealNews has ever tracked for a new pair. Best Buy's $398 is a comparable value, not a past selling price — the deal is the $169.99 doorbuster itself.",
+    source: "Best Buy product page, confirmed by DealNews",
+    blurb: "Flagship noise-cancelling over-ears, 30-hour battery, multipoint Bluetooth.",
+  },
+  {
+    id: "airpods-pro-3",
+    name: "Apple AirPods Pro 3 (USB-C, Active Noise Cancellation)",
+    category: "audio",
+    store: "Amazon",
+    sale: 149.00,
+    usual: 249.00,
+    link: "https://www.amazon.com/dp/B0FQFB8FMG",
+    verdict: "new-low",
+    evidence:
+      "Record low — the previous best was $199. CNN Underscored lists $149 as the lowest price ever seen; also $149 at Walmart the same day.",
+    source: "CNN Underscored, 25–26 Nov 2026",
+    blurb: "Apple's newest Pro earbuds with heart-rate sensing and live translation.",
+  },
+  {
+    id: "macbook-air-m5",
+    name: "Apple MacBook Air 13-inch (M5, 16GB RAM, 512GB SSD)",
+    category: "computing",
+    store: "Amazon",
+    sale: 1049.00,
+    usual: 1299.00,
+    link: "https://www.amazon.com/dp/B0GR19X8DC",
+    verdict: "strong",
+    evidence:
+      "$250 off list and $50 below the $1,099 price the same machine sold at before Apple's price rise — the cheapest way to get an M5 Air right now.",
+    source: "MacObserver, 23 Nov 2026",
+    blurb: "Apple's newest thin-and-light laptop, M5 chip, 16GB unified memory.",
+  },
+  {
+    id: "hp-omnibook-5",
+    name: "HP OmniBook 5 14-inch 2K OLED Touchscreen Laptop (Intel Core 5, 16GB, 256GB) — Starlit Blue",
+    category: "computing",
+    store: "Best Buy",
+    sale: 449.99,
+    usual: 799.99,
+    link: "https://www.bestbuy.com/product/hp-omnibook-5-14-2k-oled-touchscreen-laptop-intel-core-5-series-3-2026-8gb-memory-256gb-ssd-starlit-blue/J3KSW748W6",
+    verdict: "strong",
+    evidence:
+      "Doorbuster: $350 off. Best Buy's own Black Friday flyer lists $449.99 as the sale price, and the 2K OLED panel is unusual at this price.",
+    source: "Best Buy product page + Best Buy Black Friday release",
+    blurb: "OLED touchscreen laptop with a sharp 2K display, 16GB RAM, Windows 11.",
+  },
+  {
+    id: "galaxy-s26-fe",
+    name: "Samsung Galaxy S26 FE 128GB (Unlocked) — Graphite",
+    category: "phones",
+    store: "Best Buy",
+    sale: 499.99,
+    usual: 699.99,
+    link: "https://www.bestbuy.com/product/samsung-galaxy-s26-fe-128gb-unlocked-graphite/JJGRF3V6G5",
+    verdict: "strong",
+    evidence:
+      "$200 off the unlocked price, no trade-in or carrier plan required. Sold and shipped by Best Buy.",
+    source: "Best Buy product page",
+    blurb: "Samsung's fan-edition flagship with a 50MP camera, unlocked for any carrier.",
+  },
+  {
+    id: "watch-series-12",
+    name: "Apple Watch Series 12 GPS 42mm — Light Gold",
+    category: "wearables",
+    store: "Amazon",
+    sale: 299.00,
+    usual: 399.00,
+    link: "https://www.amazon.com/dp/B0HJ9ZXCSD",
+    verdict: "new-low",
+    evidence:
+      "All-time low for the brand-new Series 12, which launched at $399 in September. MacObserver's deal roundup flags $299 as the lowest price yet.",
+    source: "MacObserver, 25 Nov 2026",
+    blurb: "Apple's latest watch with hypertension notifications and a brighter display.",
+  },
+  {
+    id: "watch-se-3",
+    name: "Apple Watch SE 3 GPS 40mm",
+    category: "wearables",
+    store: "Amazon",
+    sale: 179.00,
+    usual: 249.00,
+    link: "https://www.amazon.com/dp/B0HJ9SMYXY",
+    verdict: "new-low",
+    evidence:
+      "Lowest price ever for the new SE 3 — DealNews calls $179 the cheapest it has tracked, $70 under list.",
+    source: "MacObserver, 23 Nov 2026; DealNews",
+    blurb: "The affordable Apple Watch with the S10 chip and always-on display.",
+  },
+  {
+    id: "airtag-2",
+    name: "Apple AirTag (2nd Generation) — Single",
+    category: "phones",
+    store: "Amazon",
+    sale: 18.00,
+    usual: 29.00,
+    link: "https://www.amazon.com/dp/B0GJTFXNRX",
+    verdict: "new-low",
+    evidence:
+      "Record low for the new 2nd-generation AirTag — the previous best was $24. CNN lists $18 as the lowest price seen.",
+    source: "CNN Underscored, 25–26 Nov 2026",
+    blurb: "Apple's new tracker with longer range and a louder speaker.",
+  },
+  {
+    id: "tcl-65-s4cf",
+    name: "TCL 65\" S4CF Series 4K UHD HDR Smart TV with Fire TV (2026)",
+    category: "tvs",
+    store: "Best Buy",
+    sale: 229.99,
+    usual: 469.99,
+    link: "https://www.bestbuy.com/product/tcl-65-s4cf-series-4k-uhd-hdr-smart-tv-with-fire-tv-2026/J36QYTHZVP",
+    verdict: "strong",
+    evidence:
+      "Best Buy's Black Friday release lists $240 off. Best Buy's $469.99 is a comparable value, not a past selling price — but $229.99 is a genuine doorbuster for a 65-inch 4K TV.",
+    source: "Best Buy product page + Best Buy Black Friday release",
+    blurb: "65-inch 4K HDR TV with Fire TV built in — the cheapest big-screen route.",
+  },
+  {
+    id: "hisense-98-qd5",
+    name: "Hisense 98\" Class QD5 Series Hi-QLED 4K UHD Smart Google TV (2025) — 98QD5QG",
+    category: "tvs",
+    store: "Best Buy",
+    sale: 1299.99,
+    usual: 2299.99,
+    link: "https://www.bestbuy.com/product/hisense-98-class-qd5-series-hi-qled-4k-uhd-smart-google-tv-2025/6635801",
+    verdict: "strong",
+    evidence:
+      "$1,000 off. Best Buy's $2,299.99 is a comparable value and the page also shows a recent price of $2,153.99 — either way, $1,299.99 is a big cut for a 98-inch QLED.",
+    source: "Best Buy product page",
+    blurb: "A 98-inch QLED 4K TV with Google TV and Dolby Vision — cinema size.",
+  },
+  {
+    id: "samsung-m80h",
+    name: "Samsung 65\" Class M80H Mini-LED 4K Smart TV (2026)",
+    category: "tvs",
+    store: "Amazon",
+    sale: 497.99,
+    usual: 697.99,
+    link: "https://www.amazon.com/dp/B0GP93ZMTX",
+    verdict: "strong",
+    evidence:
+      "$200 off list. DealsSpy's price history shows $497.99 is below the recent $559.99 street price, not just a one-day blip.",
+    source: "CNN Underscored; DealsSpy price history",
+    blurb: "65-inch Mini-LED 4K TV with Samsung's smart TV platform and gaming hub.",
+  },
+  {
+    id: "insignia-40-f40",
+    name: "Insignia 40\" Class F40 Series LED Full HD (1080p) Smart Fire TV — NS-40F401NA26",
+    category: "tvs",
+    store: "Best Buy",
+    sale: 84.98,
+    usual: 149.99,
+    link: "https://www.bestbuy.com/product/insignia-40-class-f40-series-led-full-hd-1080p-smart-fire-tv/J2FPJK67CQ",
+    verdict: "strong",
+    evidence:
+      "Best Buy lists a $65.01 saving on the product page. Best Buy's $149.99 is a comparable value, not a past selling price — $84.98 is still a solid doorbuster for a 40-inch Fire TV.",
+    source: "Best Buy product page",
+    blurb: "40-inch 1080p Fire TV for a bedroom, kitchen or dorm — Alexa voice remote included.",
+  },
+  {
+    id: "fire-tv-stick-4k-plus",
+    name: "Fire TV Stick 4K Plus (2025)",
+    category: "tvs",
+    store: "Amazon",
+    sale: 29.99,
+    usual: 69.99,
+    link: "https://www.amazon.com/dp/B0F7Z4QZTT",
+    verdict: "new-low",
+    evidence:
+      "57% off. The early-sale price was $40; it dropped to $29.99 by 25 Nov, and Target's own listing confirms $29.99 against a $69.99 regular price.",
+    source: "Amazon listing, confirmed by Target listing",
+    blurb: "Amazon's newest 4K streaming stick with Wi-Fi 6 and Alexa voice remote.",
+  },
+  {
+    id: "kindle-colorsoft",
+    name: "Kindle Colorsoft 16GB (2024) — Color E-Ink Reader",
+    category: "computing",
+    store: "Amazon",
+    sale: 169.99,
+    usual: 289.99,
+    link: "https://www.amazon.com/dp/B0CGVSKR1G",
+    verdict: "strong",
+    evidence:
+      "41% off. Abt lists $169.99 against a $289.99 comparable value. Note: the 16GB model launched at $249.99, so the saving against launch is $80 — still a real cut.",
+    source: "Amazon listing; Abt price check",
+    blurb: "Kindle with a color e-ink screen — comics, covers and highlights in color.",
+  },
+  {
+    id: "mx-master-3s",
+    name: "Logitech MX Master 3S Wireless Performance Mouse",
+    category: "computing",
+    store: "Amazon",
+    sale: 76.00,
+    usual: 99.99,
+    link: "https://www.amazon.com/dp/B09HMKFDXC",
+    verdict: "strong",
+    evidence:
+      "24% off and CNN's lowest price of the year for the standard MX Master 3S — the best-reviewed productivity mouse on the market.",
+    source: "CNN Underscored",
+    blurb: "Quiet-click flagship mouse with an 8,000 DPI sensor and multi-device flow.",
+  },
+  {
+    id: "anker-nano-45w",
+    name: "Anker Nano 45W USB-C Charger with Smart Display (A121D)",
+    category: "phones",
+    store: "Amazon",
+    sale: 25.99,
+    usual: 39.99,
+    link: "https://www.amazon.com/dp/B0G1MRLXMV",
+    verdict: "new-low",
+    evidence:
+      "Lowest price of the year per CNN — $14 off, and the built-in display shows live wattage. Also $25.99 at Anker's own store.",
+    source: "CNN Underscored",
+    blurb: "Compact 45W GaN charger with a smart display that shows real-time output.",
+  },
+  {
+    id: "breville-bov900",
+    name: "Breville Smart Oven Air Fryer Pro BOV900BSS — Brushed Stainless Steel",
+    category: "home",
+    store: "Amazon",
+    sale: 300.00,
+    usual: 399.95,
+    link: "https://www.amazon.com/dp/B01N5UPTZS",
+    verdict: "strong",
+    evidence:
+      "$100 off list — and well below the 90-day Amazon average of $363 that DealNews cites, so this is a genuine dip, not a fake markdown.",
+    source: "DealNews, 25 Nov 2026",
+    blurb: "Countertop convection oven with air frying, 13 cooking functions, super convection.",
+  },
+  {
+    id: "sonicare-4100",
+    name: "Philips Sonicare 4100 Power Toothbrush (HX3681/24) — Black",
+    category: "home",
+    store: "Amazon",
+    sale: 29.99,
+    usual: 49.99,
+    link: "https://www.amazon.com/dp/B09LD7WRVS",
+    verdict: "strong",
+    evidence:
+      "40% off list. DealNews verified $29.99 against the $49.99 list price on 15 Nov and it is still holding at Black Friday.",
+    source: "DealNews",
+    blurb: "Sonic electric toothbrush with pressure sensor and 2-week battery life.",
+  },
+  {
+    id: "reolink-doorbell",
+    name: "Reolink 2K Battery Wi-Fi Video Doorbell (2nd Gen)",
+    category: "home",
+    store: "Amazon",
+    sale: 119.99,
+    usual: 149.99,
+    link: "https://www.amazon.com/dp/B0HCN484QV",
+    verdict: "strong",
+    evidence:
+      "20% off through 2 Dec. CNN lists $120 at Reolink and Amazon's own listing shows the same $119.99 against a $149.99 regular price.",
+    source: "CNN Underscored, 25–26 Nov 2026",
+    blurb: "Battery-powered video doorbell with 2K video, no subscription needed for local storage.",
+  },
+];
+
+const CATEGORIES = [
+  { id: "all", label: "All categories" },
+  { id: "audio", label: "Audio" },
+  { id: "computing", label: "Computing" },
+  { id: "tvs", label: "TVs & Streaming" },
+  { id: "wearables", label: "Wearables" },
+  { id: "phones", label: "Phones & Accessories" },
+  { id: "home", label: "Home & Kitchen" },
+];
+
+const STORES = ["All stores", "Amazon", "Best Buy"];
+
+const VERDICTS = {
+  "new-low": { label: "NEW LOW", title: "Lowest price ever tracked for this item" },
+  strong: { label: "STRONG DEAL", title: "A genuine cut below the usual street price" },
+};

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FridayFinds — Real Black Friday Deals, Price-Checked 27 Nov 2026</title>
+<meta name="description" content="Nineteen real Black Friday deals, each price-checked on 27 Nov 2026 at Amazon or Best Buy, with an honest verdict on whether it is actually a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">FF</span>
+      <div>
+        <h1>FridayFinds</h1>
+        <p class="tagline">Real Black Friday deals — every price checked, every discount judged.</p>
+      </div>
+    </div>
+    <div class="checked-badge">
+      <span class="dot" aria-hidden="true"></span>
+      Prices checked <strong>27 Nov 2026</strong>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="intro" aria-label="About this finder">
+    <h2>Black Friday 2026 — the deals that actually are deals</h2>
+    <p>
+      Every deal below was price-checked on <strong>27 November 2026</strong> at the store named
+      on the card — Amazon or Best Buy — or in a deals publication that names the store and the
+      price it read there. Each card carries an honest verdict: <strong>NEW LOW</strong> means the
+      lowest price ever tracked, <strong>STRONG DEAL</strong> means a genuine cut below the usual
+      street price. Where a store quotes a “comparable value” instead of a past selling price, the
+      evidence line says so. Prices move fast on Black Friday — always check the store page before
+      you pay.
+    </p>
+  </section>
+
+  <section class="stats" id="stats" aria-label="Deal summary"></section>
+
+  <section class="controls" aria-label="Search and filter deals">
+    <label class="control search">
+      <span class="control-label">Search</span>
+      <input id="q" type="search" placeholder="Try “airpods”, “tv”, “apple”…" autocomplete="off">
+    </label>
+    <label class="control">
+      <span class="control-label">Category</span>
+      <select id="category"></select>
+    </label>
+    <label class="control">
+      <span class="control-label">Store</span>
+      <select id="store"></select>
+    </label>
+    <label class="control">
+      <span class="control-label">Minimum discount</span>
+      <select id="minDiscount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="control">
+      <span class="control-label">Sort by</span>
+      <select id="sort">
+        <option value="discount">Biggest discount %</option>
+        <option value="savings">Biggest saving ($)</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </label>
+    <label class="control check">
+      <input id="newLowsOnly" type="checkbox">
+      <span>New lows only</span>
+    </label>
+  </section>
+
+  <p class="result-line" id="resultLine" aria-live="polite"></p>
+
+  <section id="detail" class="detail" hidden aria-label="Deal detail"></section>
+
+  <section id="grid" class="grid" aria-label="Deals"></section>
+
+  <p class="empty" id="empty" hidden>No deals match those filters. Try clearing the search or lowering the minimum discount.</p>
+
+  <section class="method" aria-label="How prices were checked">
+    <h2>How we checked</h2>
+    <ul>
+      <li><strong>When:</strong> every price on this page was read on 27 November 2026 (Asia/Jakarta).</li>
+      <li><strong>Where:</strong> the store's own product page (Amazon or Best Buy), or a deals publication that names the store and the price it read — CNN Underscored, DealNews, MacObserver, DealsSpy, or the store's own Black Friday release.</li>
+      <li><strong>“Usual” price:</strong> the store's list price at the time of checking. Best Buy labels some of these a “comparable value” rather than a past selling price — those cards say so, and the verdict is judged on the sale price itself.</li>
+      <li><strong>Verdicts:</strong> NEW LOW = lowest price ever tracked for that item. STRONG DEAL = a real cut below the usual street price (we checked price histories where one was available). No inflated “was” prices are repeated as if they were real.</li>
+      <li><strong>Not affiliated:</strong> FridayFinds is an independent finder. Links go to the store; we earn nothing from them. Prices change — confirm at checkout.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>FridayFinds — Black Friday 2026 deal finder. Prices checked 27 Nov 2026 at Amazon and Best Buy. Not affiliated with Amazon, Best Buy, Apple, Sony, Samsung, or any brand shown.</p>
+  </div>
+</footer>
+
+<script src="deals.js"></script>
+<script src="render.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
