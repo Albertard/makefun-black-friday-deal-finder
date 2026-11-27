@@ -1,7 +1,8 @@
 # FridayFinds — Black Friday Deal Finder
 
 [![black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
-[![black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01-submissions.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/Albertard/makefun-black-friday-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/Albertard/makefun-black-friday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 A static deal finder for Black Friday 2026: **19 real deals**, each price-checked on
 27 November 2026 at Amazon or Best Buy, with an honest verdict on whether it is actually
